@@ -7,7 +7,7 @@ import MovieDetails from "./pages/MovieDetails";
 
 export default function App() {
   return (
-    <Router>
+    <Router basename="/react-final-project">
       <Nav />
       <Routes>
         <Route path="/" element={<Home />} />
