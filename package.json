@@ -1,6 +1,7 @@
 {
   "name": "nixs-movies",
   "version": "0.1.0",
+  "homepage": "https://nixxx-journey.github.io/react-final-project/",
   "private": true,
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
