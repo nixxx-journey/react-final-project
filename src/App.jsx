@@ -6,6 +6,16 @@ import Nav from "./components/Nav";
 import MovieDetails from "./pages/MovieDetails";
 
 export default function App() {
+  const redirect = new URLSearchParams(window.location.search).get("redirect");
+
+  if (redirect) {
+    window.history.replaceState(
+      null,
+      "",
+      `/react-final-project${redirect}`
+    );
+  }
+
   return (
     <Router basename="/react-final-project">
       <Nav />
